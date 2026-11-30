@@ -50,7 +50,10 @@
   <li>광고는 Google AdMob의 <strong>비개인화 광고</strong>만 요청하며 광고 ID 권한(AD_ID)을 사용하지 않습니다. AdMob의 데이터 처리는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다.</li>
 </ul>
 
-<h2>선택 기능: 사이트 차단과 화면 공유</h2><p>사이트 차단은 동의 후 Android 로컬 VPN에서 일반 DNS 요청만 처리합니다. 차단하지 않은 도메인 질의는 Google Public DNS(dns.google)에 HTTPS로 전송됩니다. 일반 인터넷 트래픽은 터널을 통과하지 않으며 앱은 접속 기록을 저장하거나 파트너에게 보내지 않습니다. 보안 DNS는 필터를 우회할 수 있습니다. 알림의 중지 버튼으로 끌 수 있습니다. 앱 차단용 접근성 서비스는 선택한 앱 실행을 감지하는 데 사용하며 사용자가 시스템 설정에서 해제할 수 있습니다. 화면 공유(같이보기)는 사용자가 시스템 동의 창으로 직접 시작할 때만 화면을 연결된 상대에게 실시간 전송하며(WebRTC, 연결 정보 교환에 Firebase 사용), 녹화 파일을 만들거나 서버에 저장하지 않습니다. 공유 중에는 상시 알림이 표시되고 언제든 멈출 수 있습니다.</p><h2>6. 제3자 제공</h2>
+<h2>선택 기능 안내</h2>
+<p>앱 차단용 접근성 서비스는 선택한 앱 실행을 감지하는 데 사용하며 사용자가 시스템 설정에서 해제할 수 있습니다. 화면 공유(같이보기)는 사용자가 시스템 동의 창으로 직접 시작할 때만 화면을 연결된 상대에게 실시간 전송하며(WebRTC, 연결 정보 교환에 Firebase 사용), 녹화 파일을 만들거나 서버에 저장하지 않습니다. 공유 중에는 상시 알림이 표시되고 언제든 멈출 수 있습니다.</p>
+<p><strong>버전별 웹사이트 차단 안내.</strong> 2.1.6부터 웹사이트 차단과 이 기능을 위한 Android VPN 및 DNS 전송을 제거했습니다. 이전 버전에서 웹사이트 차단을 켠 경우, 앱은 로컬 VPN에서 일반 DNS 요청을 처리하고 차단하지 않은 도메인 질의를 Google Public DNS(dns.google)에 HTTPS로 보냈습니다. 일반 인터넷 트래픽은 VPN을 통과하지 않았고 앱이 접속 기록을 저장하거나 파트너에게 보내지 않았습니다. 이전 버전의 필터는 알림에서 중지할 수 있습니다.</p>
+<h2>6. 제3자 제공</h2>
 <p>사용자의 기록을 제3자에게 판매·제공하지 않습니다. 위 기능의 서비스 제공자(Google) 외에는 데이터가 전달되지 않습니다.</p>
 
 <h2>7. 보관·삭제</h2>
@@ -81,7 +84,10 @@
 <p>Location (while in use) only for location sharing or SOS; notifications for reminders; biometrics for unlock (handled by the OS); internet for Play Billing, AdMob and Firebase.</p>
 <h2>When partner linking is on</h2>
 <p>Check-ins, moods, answers, agreements, signals, SOS (with location if you allowed it) are stored in Firebase Firestore (anonymous auth) and delivered to the partner's device. <strong>PIN, emergency contact and location-sharing points are never uploaded.</strong> Unlinking deletes the records you sent from the server and removes you from the pair. Storage: Google Cloud (US region).</p>
-<h2>Optional site protection</h2><p>With your consent, a local VPN filters standard DNS queries. Allowed queries are sent to Google Public DNS (dns.google) over HTTPS. Ordinary traffic bypasses the tunnel; browsing history is not stored or shared with a partner. Encrypted DNS may bypass filtering. Stop it from the notification. The app-block feature uses an accessibility service only to detect launches of apps you chose; you can turn it off in system settings. Screen sharing (Watch together) starts only when you approve the system prompt, streams your screen live to your linked partner (WebRTC, with Firebase used to set up the connection), and never records or stores it on a server. A notification is shown while sharing.</p><h2>Payments and ads</h2>
+<h2>Optional features</h2>
+<p>The app-block feature uses an accessibility service only to detect launches of apps you chose. You can turn it off in system settings. Screen sharing (Watch together) starts only when you approve the system prompt, streams your screen live to your linked partner (WebRTC, with Firebase used to set up the connection), and never records or stores it on a server. A notification is shown while sharing.</p>
+<p><strong>Website filtering by version.</strong> Version 2.1.6 removes website blocking and the Android VPN and DNS forwarding used by that feature. If website filtering was enabled in an earlier version, the local VPN processed standard DNS requests and sent allowed queries to Google Public DNS (dns.google) over HTTPS. Ordinary traffic bypassed the VPN, and the app did not store or share browsing history with a partner. You can stop filtering in earlier versions from the notification.</p>
+<h2>Payments and ads</h2>
 <p>Payments are processed by Google Play; the app never sees card details. Ads are non-personalized AdMob ads; the AD_ID permission is not used.</p>
 <h2>Deletion</h2>
 <p>Settings → Erase all data (device). Settings → Link partner → Unlink (server). For full server deletion email <a href="mailto:kayno@naver.com">kayno@naver.com</a>; handled within 7 days.</p>
