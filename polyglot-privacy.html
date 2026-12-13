@@ -1,27 +1,205 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Polyglot 개인정보처리방침</title><style>body{max-width:860px;margin:40px auto;padding:0 20px;font:17px/1.8 system-ui;color:#23313f}h1{line-height:1.3}h2{margin-top:32px}a{color:#0b6bcb}hr{margin:48px 0}</style></head><body>
-<h1>Polyglot 개인정보처리방침</h1>
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Polyglot 개인정보처리방침 및 계정 삭제 안내 · Polyglot privacy and account deletion">
+  <title>Polyglot 개인정보처리방침 · Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f2f6f4; --surface: #fff; --text: #183129; --muted: #455e55;
+      --accent: #075e4b; --border: #cddbd5; --on-action: #fff; --focus: #1562a2;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12201d; --surface: #1a2d27; --text: #eaf4ef; --muted: #bdcec6;
+        --accent: #94e3c7; --border: #436259; --on-action: #102921; --focus: #a6d7ff;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 1rem/1.7 system-ui, sans-serif; overflow-wrap: anywhere;
+    }
+    .shell {
+      width: min(48rem, calc(100% - 2rem)); margin: 0 auto;
+      padding: clamp(1.25rem, 5vw, 3rem) 0 3rem;
+    }
+    header { margin-bottom: 1.25rem; }
+    h1 { margin: 0; font-size: clamp(1.9rem, 6vw, 3.2rem); line-height: 1.18; letter-spacing: -.025em; }
+    h2, h3 { line-height: 1.35; }
+    h2 { margin: 0 0 .75rem; font-size: 1.35rem; }
+    h3 { margin: 1.2rem 0 .4rem; font-size: 1.1rem; }
+    p { margin: 0 0 1rem; }
+    p:last-child { margin-bottom: 0; }
+    .metadata { color: var(--muted); font-size: .925rem; margin: .65rem 0; }
+    a { color: var(--accent); text-underline-offset: .15em; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem .75rem; margin-bottom: .75rem; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; padding: .35rem .4rem; }
+    nav a[aria-current="true"] { font-weight: 700; text-decoration-thickness: .16em; }
+    header > [data-locale]:not([hidden]) + [data-locale]:not([hidden]),
+    .policy-section > [data-locale]:not([hidden]) + [data-locale]:not([hidden]) { margin-top: 1.5rem; }
+    main { display: grid; gap: .9rem; }
+    .policy-section, details {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 1rem;
+      padding: clamp(1rem, 4vw, 1.6rem); scroll-margin-top: 1rem;
+    }
+    #account-deletion { border-inline-start: .27rem solid var(--accent); }
+    .action {
+      display: inline-flex; align-items: center; min-height: 44px; max-width: 100%;
+      padding: .45rem .8rem; border-radius: .5rem;
+      background: var(--accent); color: var(--on-action); font-weight: 700;
+    }
+    summary { cursor: pointer; color: var(--accent); font-weight: 700; }
+    details[open] summary { margin-bottom: .85rem; }
+  </style>
+</head>
+<body>
+<div class="shell">
+  <header>
+    <nav aria-label="언어와 계정 삭제 · Languages and account deletion">
+      <a href="?lang=ko#privacy-ko" data-switch="ko" lang="ko" hreflang="ko">한국어</a>
+      <a href="?lang=en#privacy-en" data-switch="en" lang="en" hreflang="en">English</a>
+      <a href="#account-deletion"><span lang="ko" data-locale="ko">계정 삭제</span> <span lang="en" data-locale="en">Account deletion</span></a>
+      <a href="#version-1-0-3"><span lang="ko" data-locale="ko">기존 버전 1.0.3 안내</span> <span lang="en" data-locale="en">Notice for version 1.0.3</span></a>
+    </nav>
+    <div lang="ko" data-locale="ko" id="privacy-ko">
+      <h1>Polyglot 개인정보처리방침</h1>
+      <p class="metadata">Android 1.2.0 · com.herion.polyglot · 개발자 Herion</p>
+      <p>1.2.0의 온라인 기능이 제공되는 경우에는 아래 안내가 적용됩니다.</p>
+    </div>
+    <div lang="en" data-locale="en" id="privacy-en">
+      <h1>Polyglot Privacy Policy</h1>
+      <p class="metadata">Android 1.2.0 · com.herion.polyglot · Developer Herion</p>
+      <p>The notice below applies to the online features of version 1.2.0 when they are available.</p>
+    </div>
+  </header>
+  <main>
+<section class="policy-section" id="learning-and-accounts">
+  <div lang="ko" data-locale="ko">
+    <h2>1. 학습 기록과 계정</h2>
+    <p>Polyglot은 학습 카드, 복습 기록, 문법·이야기 진도, 학습 활동과 설정을 기기에 저장합니다. 온라인 계정 서비스에 연결되면 별도로 로그인하지 않아도 게스트 계정이 생성될 수 있습니다. 게스트 계정에는 앱이 생성한 사용자 식별자, 표시 이름, 프로필 색상, 친구 코드가 포함됩니다.</p>
+    <p>계정에 연결된 동안 학습 카드와 복습 결과, 학습 언어와 수준, 경험치·보석·연속 학습일, 문법·이야기 진도, 일부 설정을 서버와 동기화합니다. 동기화에는 기기별 앱 식별자, 시간대 차이, 기록 시각이 사용될 수 있습니다. 이 정보는 학습 기록을 이어서 사용하고 진도와 온라인 기능을 제공하는 데 사용합니다.</p>
+    <p>Google로 로그인하면 로그인 토큰을 검증하고, Google 계정 식별자와 제공된 경우 확인된 이메일 주소를 계정에 연결합니다. 계정을 처음 만들 때 Google의 표시 이름을 사용할 수 있습니다. 이메일로 가입하면 이메일 주소를 저장하고 비밀번호는 복원할 수 없는 해시로 보관합니다. 온라인 서비스는 접속 IP와 로그인 시도 정보를 인증과 반복 요청 방지에 사용합니다.</p>
+  </div>
+  <div lang="en" data-locale="en">
+    <h2>1. Learning records and accounts</h2>
+    <p>Polyglot stores study cards, review history, grammar and story progress, learning activity, and settings on your device. When the online account service is reachable, Polyglot can create a guest account even if you have not signed in. A guest account includes an app-generated user ID, a display name, a profile color, and a friend code.</p>
+    <p>While using a connected account, Polyglot syncs study cards, review results, learning languages and levels, experience points, gems, streaks, grammar and story progress, and some settings. Sync can use an app installation identifier, your time zone offset, and record timestamps. These records let you continue studying across devices and use progress and online features.</p>
+    <p>If you sign in with Google, Polyglot verifies the sign-in token and links your Google account ID and verified email address, when available. Polyglot may use your Google display name to set up a new account. If you register by email, Polyglot stores your email address and a one-way password hash. The online service uses network IP addresses and sign-in attempt information for authentication and to limit repeated requests.</p>
+  </div>
+</section>
+<section class="policy-section" id="microphone-and-tutor">
+  <div lang="ko" data-locale="ko">
+    <h2>2. 마이크와 AI 튜터</h2>
+    <p>말하기 연습의 단어 확인은 기기의 음성 인식 서비스에 인식을 요청합니다. 이 기능으로 말한 원본 음성은 Polyglot 서버로 전송하지 않습니다. 학습 결과는 다른 학습 기록과 같이 동기화될 수 있습니다. 마이크 접근은 기기 설정에서 관리할 수 있습니다.</p>
+    <p><strong>상세 발음 분석</strong>을 켜고 녹음을 분석하도록 선택하면, 녹음과 함께 학습 언어, 연습 문장, 필요한 경우 읽는 법을 Polyglot 서버에 보내 소리와 억양을 분석합니다. 녹음은 제출과 분석을 위해 임시로 처리하며, Polyglot 계정 기록에 원본 녹음을 저장하지 않습니다. 일일 이용 횟수와 연습 결과는 저장될 수 있습니다.</p>
+    <p><strong>AI 튜터</strong>를 사용하면 대화 내용과 일부 이전 메시지, 학습 언어·수준, 연습할 어휘 등 응답에 필요한 정보가 Polyglot 서버로 전송됩니다. 음성 입력을 선택하면 기기에 설정된 음성 인식 서비스가 음성을 처리하며, 서비스에 따라 온라인 처리가 이뤄질 수 있습니다. 튜터에는 인식된 글자가 전달됩니다. 응답은 운영 서버의 로컬 모델이 생성합니다. 사용자가 앱에서 응답을 신고하면 생성된 답변·번역·교정·힌트와 신고 계정 식별자가 안전 검토를 위해 Polyglot 서버에 저장됩니다. 교정에는 사용자가 말한 문장 일부가 포함될 수 있습니다.</p>
+  </div>
+  <div lang="en" data-locale="en">
+    <h2>2. Microphone and AI tutor</h2>
+    <p>Word recognition in speaking exercises uses your device’s speech recognition service. Polyglot does not send the original audio to its own server in this mode. Your practice results can sync with the rest of your learning records. You can manage microphone access in your device settings.</p>
+    <p>If you turn on <strong>detailed pronunciation analysis</strong> and choose to analyze a recording, Polyglot sends the recording, selected language, practice phrase, and reading guide when relevant to its server for sound and intonation feedback. The recording is handled temporarily for submission and analysis. Polyglot does not keep the original recording in your account. Daily usage counts and practice results can be stored.</p>
+    <p>When you use the <strong>AI tutor</strong>, Polyglot sends your messages, some previous turns, and the information needed to generate a reply, such as your learning language, level, and practice vocabulary. If you choose voice input, the speech recognition service configured on your device processes the recording and may use online processing. The tutor receives the resulting text. A model running on the Polyglot server generates replies. If you report a response in the app, the generated reply, translation, corrections, hints, and your reporting account identifier are stored on the Polyglot server for safety review. Corrections can include parts of the sentence you shared.</p>
+  </div>
+</section>
+<section class="policy-section" id="friends-and-billing">
+  <div lang="ko" data-locale="ko">
+    <h2>3. 친구, 리그와 Google Play 결제</h2>
+    <p>친구와 리그 참가자에게는 기능에 따라 표시 이름, 프로필 색상, 주간 경험치, 연속 학습일, 배우는 언어가 표시될 수 있습니다. 친구 요청과 하이파이브 활동을 처리하며, 이메일 주소는 다른 학습자에게 표시하지 않습니다.</p>
+    <p>Google은 Google 로그인과 Google Play 결제를 각각 처리합니다. Polyglot은 구매 옵션의 상품 식별자와 구매 토큰을 서버로 보내 Google Play에서 구매를 확인합니다. 확인 결과와 구독 상태·만료 정보는 이용권 제공과 복원에 사용합니다. 카드 번호 등 결제수단 정보는 Google Play에서 처리하며 Polyglot은 받지 않습니다.</p>
+    <p>앱의 학습용 발음 음원은 Google Play 앱 자산 팩으로 받을 수 있으며, 이 다운로드는 Google Play에서 처리합니다.</p>
+  </div>
+  <div lang="en" data-locale="en">
+    <h2>3. Friends, leagues, and Google Play billing</h2>
+    <p>Friends and league participants may see your display name, profile color, weekly experience points, streak, and learning languages depending on the feature. Polyglot processes friend requests and high fives. Your email address is private from other learners.</p>
+    <p>Google provides Google sign-in and processes Google Play payments. Polyglot sends the product ID and purchase token to its server and checks the purchase with Google Play. Verification results and subscription status and expiration information support access and purchase restoration. Google Play handles payment details such as card numbers. Polyglot does not receive those details.</p>
+    <p>Google Play delivers the app&#x27;s pronunciation examples as asset packs and handles those downloads.</p>
+  </div>
+</section>
+<section class="policy-section" id="account-deletion">
+  <div lang="ko" data-locale="ko">
+    <h2>4. 보관과 계정 삭제</h2>
+    <p><a class="action" href="mailto:kayno@naver.com?subject=Polyglot%20account%20deletion">계정 삭제 요청 메일 보내기</a></p>
+    <p>Polyglot은 계정 유지와 설정·학습 기록 동기화, 친구·리그 운영, 이용권 확인에 필요한 기록을 서버에 보관합니다.</p>
+    <p><strong>앱에서 삭제</strong>하려면 로그인된 게스트 또는 개인 계정 상태에서 <strong>설정 → 계정 → 계정 삭제</strong>를 선택하세요. 삭제를 마치면 Polyglot 서버의 계정, 동기화된 학습 기록, 친구·리그 활동, 이용 횟수, AI 응답 신고 및 구매 확인 기록과 현재 기기의 Polyglot 학습 기록을 지웁니다. 다른 기기에 남은 학습 기록이나 직접 내보내 별도로 저장한 파일은 해당 기기나 파일 저장 위치에서 관리하세요.</p>
+    <p><strong>앱 없이 삭제를 요청</strong>하려면 <a href="mailto:kayno@naver.com?subject=Polyglot%20account%20deletion">kayno@naver.com</a>으로 메일을 보내 주세요. 사용한 로그인 이메일 또는 게스트 친구 코드를 알고 있다면 알려 주세요. 계정 소유 여부를 확인한 뒤 처리하며, 비밀번호나 인증 코드는 보내지 마세요.</p>
+    <p>구독을 해지하거나 Google에 보관된 결제 내역을 확인하려면 <a href="https://play.google.com/store/account/subscriptions">Google Play 구독 관리</a>를 이용하세요.</p>
+  </div>
+  <div lang="en" data-locale="en">
+    <h2>4. Retention and account deletion</h2>
+    <p><a class="action" href="mailto:kayno@naver.com?subject=Polyglot%20account%20deletion">Email an account deletion request</a></p>
+    <p>Polyglot retains server records needed to maintain accounts, sync settings and learning progress, operate friends and leagues, and verify entitlements.</p>
+    <p><strong>To delete in the app</strong>, go to <strong>Settings → Account → Delete account</strong> while signed into a guest or personal account. Once completed, Polyglot deletes the account, synced learning records, friend and league activity, usage counts, AI response reports, and purchase verification records from its service. This action also clears Polyglot learning records on the device you used. Manage records stored on other devices and files you exported separately on those devices or in the location where you saved them.</p>
+    <p><strong>To request deletion without the app</strong>, email <a href="mailto:kayno@naver.com?subject=Polyglot%20account%20deletion">kayno@naver.com</a>. Include your sign-in email or guest friend code if you have it. We verify account ownership before acting on the request. Keep passwords and verification codes private.</p>
+    <p>To cancel a subscription or manage billing records held by Google, go to <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.</p>
+  </div>
+</section>
+<section class="policy-section" id="protection">
+  <div lang="ko" data-locale="ko">
+    <h2>5. 보호 및 문의</h2>
+    <p>Android 출시판에서 Polyglot 서비스로 전송되는 정보는 HTTPS로 보호됩니다. 학습 알림이나 마이크 접근은 기기 설정에서 관리할 수 있습니다. 개인정보 열람, 수정, 삭제 및 기타 문의는 <a href="mailto:kayno@naver.com">kayno@naver.com</a>으로 보내 주세요.</p>
+  </div>
+  <div lang="en" data-locale="en">
+    <h2>5. Protection and contact</h2>
+    <p>The Android release uses HTTPS to protect information sent to the Polyglot service. You can manage study reminders and microphone access in your device settings. For privacy questions or to request access, correction, or deletion, email <a href="mailto:kayno@naver.com">kayno@naver.com</a>.</p>
+  </div>
+</section>
+<details id="version-1-0-3">
+  <summary><span lang="ko" data-locale="ko">기존 버전 1.0.3 안내</span> <span lang="en" data-locale="en">Notice for version 1.0.3</span></summary>
+  <div lang="ko" data-locale="ko">
 <p>시행일: 2026-11-07 · 앱: Polyglot (com.herion.polyglot) · 운영자: Herion · 문의: <a href="mailto:kayno@naver.com">kayno@naver.com</a></p>
-<h2>처리하는 정보</h2><p>지금 버전의 Polyglot은 개발자 서버에 연결하지 않습니다. 회원가입이 필요 없고, 학습 기록(단어 카드, 복습 결과, 경험치·보석, 연속 학습일, 문법·이야기 진도, 학습 설정)은 사용자의 기기에만 저장되며 개발자에게 전송되지 않습니다.</p>
-<h2>마이크와 음성</h2><p>말하기 문제에서 마이크를 누르면 음성은 기기에 설치된 음성 인식 서비스(예: Google 음성 인식)가 처리합니다. 앱은 녹음을 저장하거나 개발자에게 전송하지 않습니다. 음성 인식 서비스의 처리는 해당 서비스 제공자의 방침을 따릅니다.</p>
-<h2>뜻 번역(Google ML Kit)</h2><p>화면 언어가 한국어·영어가 아닐 때 단어 뜻을 기기 안에서 번역하기 위해 Google ML Kit 번역을 사용합니다. 번역할 글은 기기 밖으로 나가지 않습니다. ML Kit는 번역 모델을 내려받고, API의 성능·사용 지표와 기기 정보 같은 진단 정보를 Google에 보낼 수 있습니다(<a href="https://developers.google.com/ml-kit/terms">ML Kit 약관</a>).</p>
-<h2>발음 녹음 내려받기</h2><p>학습 언어의 발음 녹음은 Google Play를 통해 앱 자산 팩으로 내려받습니다. 이 과정은 Google Play가 처리합니다.</p>
-<h2>결제</h2><p>유료 상품이 제공되는 경우 결제는 Google Play 결제로 처리되며, 결제 수단 정보는 개발자가 받지 않습니다.</p>
-<h2>알림</h2><p>학습 알림은 기기에서 예약되는 로컬 알림이며 서버를 거치지 않습니다.</p>
-<h2>수집하지 않는 정보</h2><p>위치, 연락처, 사진, 광고 식별자는 수집하지 않습니다. 광고 SDK와 분석 도구를 사용하지 않습니다.</p>
-<h2>보관과 삭제</h2><p>모든 학습 기록은 기기에 있으므로, 앱 데이터 삭제나 앱 삭제로 즉시 모두 지워집니다. '학습 기록 내보내기'는 사용자가 직접 고른 곳으로만 파일을 공유합니다.</p>
-<h2>아동</h2><p>이 앱은 13세 미만 아동을 대상으로 하지 않습니다.</p>
-<h2>변경</h2><p>계정·동기화·친구·AI 튜터 같은 서버 기능을 켜기 전에 이 방침을 먼저 갱신하고 시행일을 바꿉니다.</p>
-<hr>
-<h1>Polyglot Privacy Policy</h1>
+<h3>처리하는 정보</h3><p>Polyglot Android 1.0.3은 개발자 서버에 연결하지 않습니다. 회원가입이 필요 없고, 학습 기록(단어 카드, 복습 결과, 경험치·보석, 연속 학습일, 문법·이야기 진도, 학습 설정)은 사용자의 기기에만 저장되며 개발자에게 전송되지 않습니다.</p>
+<h3>마이크와 음성</h3><p>말하기 문제에서 마이크를 누르면 음성은 기기에 설치된 음성 인식 서비스(예: Google 음성 인식)가 처리합니다. 앱은 녹음을 저장하거나 개발자에게 전송하지 않습니다. 음성 인식 서비스의 처리는 해당 서비스 제공자의 방침을 따릅니다.</p>
+<h3>뜻 번역(Google ML Kit)</h3><p>화면 언어가 한국어·영어가 아닐 때 단어 뜻을 기기 안에서 번역하기 위해 Google ML Kit 번역을 사용합니다. 번역할 글은 기기 밖으로 나가지 않습니다. ML Kit는 번역 모델을 내려받고, API의 성능·사용 지표와 기기 정보 같은 진단 정보를 Google에 보낼 수 있습니다(<a href="https://developers.google.com/ml-kit/terms">ML Kit 약관</a>).</p>
+<h3>발음 녹음 내려받기</h3><p>학습 언어의 발음 녹음은 Google Play를 통해 앱 자산 팩으로 내려받습니다. 이 과정은 Google Play가 처리합니다.</p>
+<h3>결제</h3><p>유료 상품이 제공되는 경우 결제는 Google Play 결제로 처리되며, 결제 수단 정보는 개발자가 받지 않습니다.</p>
+<h3>알림</h3><p>학습 알림은 기기에서 예약되는 로컬 알림이며 서버를 거치지 않습니다.</p>
+<h3>수집하지 않는 정보</h3><p>위치, 연락처, 사진, 광고 식별자는 수집하지 않습니다. 광고 SDK와 분석 도구를 사용하지 않습니다.</p>
+<h3>보관과 삭제</h3><p>이 버전의 학습 기록은 기기에 저장됩니다. 기기 설정에서 앱 데이터를 지우거나 앱을 삭제해 학습 기록을 지울 수 있습니다. 직접 내보낸 파일은 저장한 위치에서 관리하세요.</p>
+<h3>아동</h3><p>이 앱은 13세 미만 아동을 대상으로 하지 않습니다.</p>
+  </div>
+  <div lang="en" data-locale="en">
 <p>Effective 2026-11-07 · App: Polyglot (com.herion.polyglot) · Operator: Herion · Contact: <a href="mailto:kayno@naver.com">kayno@naver.com</a></p>
-<h2>Data we handle</h2><p>The current version of Polyglot does not connect to any developer server. No sign-up is needed. Your study records (cards, review results, XP and gems, streaks, grammar and story progress, settings) are stored only on your device and are never sent to the developer.</p>
-<h2>Microphone and speech</h2><p>When you tap the microphone in a speaking exercise, your voice is processed by the speech recognition service installed on your device (for example Google speech recognition). The app does not store or send recordings to the developer.</p>
-<h2>Meaning translation (Google ML Kit)</h2><p>When the interface language is not Korean or English, word meanings are translated on the device with Google ML Kit. The text never leaves the device. ML Kit downloads translation models and may send API performance and usage metrics and diagnostic device information to Google (<a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>).</p>
-<h2>Pronunciation audio</h2><p>Recorded pronunciation for each language is downloaded as an app asset pack through Google Play.</p>
-<h2>Payments</h2><p>Any paid products are processed by Google Play Billing. The developer never receives your payment details.</p>
-<h2>Notifications</h2><p>Study reminders are local notifications scheduled on your device.</p>
-<h2>Not collected</h2><p>We do not collect location, contacts, photos or advertising IDs, and we use no advertising or analytics SDKs.</p>
-<h2>Retention and deletion</h2><p>All study data is on your device; clearing the app's data or uninstalling the app deletes it immediately.</p>
-<h2>Children</h2><p>The app is not directed at children under 13.</p>
-<h2>Changes</h2><p>Before enabling server features such as accounts, sync, friends or the AI tutor, we will update this policy and its effective date.</p>
-</body></html>
+<h3>Data we handle</h3><p>Polyglot Android 1.0.3 does not connect to any developer server. No sign-up is needed. Your study records (cards, review results, XP and gems, streaks, grammar and story progress, settings) are stored only on your device and are never sent to the developer.</p>
+<h3>Microphone and speech</h3><p>When you tap the microphone in a speaking exercise, your voice is processed by the speech recognition service installed on your device (for example Google speech recognition). The app does not store or send recordings to the developer.</p>
+<h3>Meaning translation (Google ML Kit)</h3><p>When the interface language is not Korean or English, word meanings are translated on the device with Google ML Kit. The text never leaves the device. ML Kit downloads translation models and may send API performance and usage metrics and diagnostic device information to Google (<a href="https://developers.google.com/ml-kit/terms">ML Kit terms</a>).</p>
+<h3>Pronunciation audio</h3><p>Recorded pronunciation for each language is downloaded as an app asset pack through Google Play.</p>
+<h3>Payments</h3><p>Any paid products are processed by Google Play Billing. The developer never receives your payment details.</p>
+<h3>Notifications</h3><p>Study reminders are local notifications scheduled on your device.</p>
+<h3>Not collected</h3><p>We do not collect location, contacts, photos or advertising IDs, and we use no advertising or analytics SDKs.</p>
+<h3>Retention and deletion</h3><p>This version stores study records on your device. Clearing the app's data or uninstalling it removes those records. Manage any files you exported in the location where you saved them.</p>
+<h3>Children</h3><p>The app is not directed at children under 13.</p>
+  </div>
+</details>
+  </main>
+</div>
+<script>
+  (() => {
+    const requested = new URLSearchParams(location.search).get("lang");
+    const locale = requested === "en" ? "en" : "ko";
+    document.documentElement.lang = locale;
+    for (const block of document.querySelectorAll("[data-locale]")) {
+      block.hidden = block.dataset.locale !== locale;
+    }
+    const links = document.querySelectorAll("[data-switch]");
+    const legacy = document.getElementById("version-1-0-3");
+    function updateNavigation() {
+      const hash = location.hash;
+      const keep = hash === "#account-deletion" || hash === "#version-1-0-3";
+      if (hash === "#version-1-0-3") legacy.open = true;
+      for (const link of links) {
+        const language = link.dataset.switch;
+        link.href = "?lang=" + language + (keep ? hash : "#privacy-" + language);
+        if (language === locale) link.setAttribute("aria-current", "true");
+      }
+    }
+    updateNavigation();
+    window.addEventListener("hashchange", updateNavigation);
+  })();
+</script>
+</body>
+</html>
