@@ -13,11 +13,12 @@
 </head>
 <body>
 <h1>CoupleGuard 개인정보 처리방침</h1>
-<p>시행일: 2026-11-10 · 앱: CoupleGuard (패키지 com.herion.coupleguard) · 개발자: Herion</p>
+<p>최초 시행일: 2026-11-10 · 개정: 2026-12-14 · 앱: CoupleGuard (패키지 com.herion.coupleguard) · 개발자: Herion</p>
+<p><a href="#delete-account">CoupleGuard 계정 삭제 요청 / Request account deletion</a></p>
 
 <h2>1. 요약</h2>
 <ul>
-  <li>CoupleGuard는 <strong>기본적으로 모든 데이터를 사용자의 기기 안에만 저장</strong>합니다. 계정 가입이 없고, 개발자는 사용자의 기록을 볼 수 없습니다.</li>
+  <li>CoupleGuard의 기본 기록은 기기에 저장됩니다. Plus의 구매 확인·복원 및 파트너 Plus 공유에는 Google 로그인이 필요합니다.</li>
   <li>"파트너 연결"(두 기기 동기화)은 선택 기능이며, 켜면 아래 4절의 항목만 Google Firebase에 저장·전송됩니다.</li>
   <li>CoupleGuard는 상대방의 기기를 몰래 들여다보거나 추적하는 기능이 없습니다. 모든 공유는 보내는 사람이 자기 기기에서 직접 켭니다.</li>
 </ul>
@@ -31,6 +32,7 @@
 <tr><td>비상 연락처(이름·전화번호)</td><td>SOS 시 문자/전화 앱 열기. 외부로 전송하지 않습니다.</td></tr>
 <tr><td>마지막 위치 1개(위도·경도·시각)</td><td>위치 공유를 켠 동안만, 앱 사용 중에만 갱신. 공유를 끄거나 동의를 철회하면 삭제.</td></tr>
 <tr><td>구매 영수증 ID, 광고 시청 횟수</td><td>중복 지급 방지, 일일 한도</td></tr>
+<tr><td>추억 스튜디오에서 선택한 사진과 생성한 영상(2.2.0 이상)</td><td>기기 안에서 사진 유사도와 밝기·선명도를 분석하고 MP4를 생성합니다. 선택 사진과 생성 영상은 임시 앱 저장소에서 처리합니다. 공유 버튼을 누르면 사용자가 선택한 대상에 영상 파일이 전달됩니다.</td></tr>
 </table>
 
 <h2>3. 권한</h2>
@@ -42,11 +44,12 @@
 </ul>
 
 <h2>4. 파트너 연결(선택)을 켰을 때</h2>
-<p>초대 코드로 두 기기를 연결하면 다음 항목이 Google Firebase(Firestore, 익명 인증)에 저장되어 상대 기기로 전달됩니다: 안부 확인, 기분, 오늘의 질문 답, 경계 합의, 안심 신호와 발송 기록, SOS(사용자가 허용한 경우 위치 포함), 기록 이벤트. <strong>PIN, 비상 연락처, 위치 공유 세션의 위치는 전송되지 않습니다.</strong> 연결을 끊으면 내가 보낸 기록이 서버에서 삭제되고 짝 정보에서 제거되며, 남은 데이터는 각 기기에만 남습니다. 저장 위치: Google Cloud(미국 리전).</p>
+<p>초대 코드로 두 기기를 연결하면 다음 항목이 Google Firebase(Firestore)에 저장되어 상대 기기로 전달됩니다: 안부 확인, 기분, 오늘의 질문 답, 경계 합의, 안심 신호와 발송 기록, SOS(사용자가 허용한 경우 위치 포함), 기록 이벤트. 파트너 기록에는 Firebase 익명 인증 또는 Google 로그인을 사용합니다. <strong>PIN, 비상 연락처, 위치 공유 세션의 위치는 전송되지 않습니다.</strong> 연결을 끊으면 내가 보낸 기록이 서버에서 삭제되고 짝 정보에서 제거되며, 남은 데이터는 각 기기에만 남습니다. 저장 위치: Google Cloud(미국 리전).</p>
 
 <h2>5. 결제·광고</h2>
 <ul>
   <li>결제는 Google Play 결제 시스템이 처리하며 앱은 카드 정보를 받지 않습니다. 구독은 Play 스토어 → 구독에서 관리·해지할 수 있습니다.</li>
+  <li>구매 확인과 복원을 위해 앱 서버가 Firebase 계정 식별자, Play 상품과 구매 토큰, 확인된 구매 상태를 처리합니다. Plus 구매자가 파트너 공유를 켜면 앱 서버가 공유 대상 계정, 연결 식별자와 이용권 상태를 처리합니다. 파트너에게는 구매자의 결제 내역이 표시되지 않습니다.</li>
   <li>광고는 Google AdMob의 <strong>비개인화 광고</strong>만 요청하며 광고 ID 권한(AD_ID)을 사용하지 않습니다. AdMob의 데이터 처리는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다.</li>
 </ul>
 
@@ -56,10 +59,12 @@
 <h2>6. 제3자 제공</h2>
 <p>사용자의 기록을 제3자에게 판매·제공하지 않습니다. 위 기능의 서비스 제공자(Google) 외에는 데이터가 전달되지 않습니다.</p>
 
-<h2>7. 보관·삭제</h2>
+<h2 id="delete-account">7. 보관·삭제 및 CoupleGuard 계정 삭제 요청</h2>
 <ul>
   <li>기기 데이터: 앱 설정 → "모든 데이터 삭제" 또는 앱 삭제로 즉시 제거.</li>
-  <li>서버 데이터(파트너 연결 사용 시): 앱 설정 → 파트너 연결 → "연결 끊기". 완전 삭제 요청은 아래 연락처로 보내 주시면 7일 안에 처리합니다.</li>
+  <li>파트너 공유 기록: 앱 설정 → 파트너 연결 → "연결 끊기".</li>
+  <li>계정과 서버 기록 삭제: <a href="mailto:kayno@naver.com?subject=CoupleGuard%20account%20deletion">계정 삭제 요청 메일 보내기</a>. 연결한 Google 계정 주소를 알려주세요. 비밀번호나 카드 정보는 보내지 마세요. 앱을 삭제한 뒤에도 요청할 수 있으며, 7일 안에 처리합니다.</li>
+  <li>계정 삭제는 Play 구독 취소와 별개입니다. 자동 갱신을 중지하려면 <a href="https://play.google.com/store/account/subscriptions">Google Play 구독 관리</a>를 이용하세요.</li>
 </ul>
 
 <h2>8. 아동</h2>
@@ -71,26 +76,28 @@
 <hr>
 <h1 class="en">CoupleGuard Privacy Policy (English)</h1>
 <div class="en">
-<p>Effective 2026-11-10 · App: CoupleGuard (com.herion.coupleguard) · Developer: Herion</p>
+<p>First effective 2026-11-10 · Updated 2026-12-14 · App: CoupleGuard (com.herion.coupleguard) · Developer: Herion</p>
 <h2>Summary</h2>
 <ul>
-  <li>By default <strong>all data stays on your device</strong>. There is no account and the developer cannot see your records.</li>
+  <li>Basic records are stored on your device. Google sign-in is required to verify or restore Plus purchases and to share Plus with a linked partner.</li>
   <li>"Link partner" (two-device sync) is optional. When enabled, only the items in section 4 are stored in Google Firebase.</li>
   <li>CoupleGuard has no feature to secretly access or track your partner's device. Every share is switched on by its owner.</li>
 </ul>
 <h2>Stored on device only</h2>
 <p>Names/emojis, relationship stage and start date; check-ins, moods, question answers, agreements, safe signals, anniversaries, SOS history; PIN (salted SHA-256 hash only), biometric setting, auto-lock; emergency contact (never transmitted); one last location point while sharing is on; purchase receipt IDs and ad counters.</p>
+<p><strong>Memory Studio in version 2.2.0 or later.</strong> Selected photos are processed in temporary app storage. Similarity, brightness, sharpness, and MP4 generation run on your device. When you tap Share, Android sends the video file to the destination you choose.</p>
 <h2>Permissions</h2>
 <p>Location (while in use) only for location sharing or SOS; notifications for reminders; biometrics for unlock (handled by the OS); internet for Play Billing, AdMob and Firebase.</p>
 <h2>When partner linking is on</h2>
-<p>Check-ins, moods, answers, agreements, signals, SOS (with location if you allowed it) are stored in Firebase Firestore (anonymous auth) and delivered to the partner's device. <strong>PIN, emergency contact and location-sharing points are never uploaded.</strong> Unlinking deletes the records you sent from the server and removes you from the pair. Storage: Google Cloud (US region).</p>
+<p>Check-ins, moods, answers, agreements, signals, and SOS (with location if you allowed it) are stored in Firebase Firestore and delivered to the linked device. Firebase anonymous authentication or Google sign-in is used. <strong>PIN, emergency contact and location-sharing points are never uploaded.</strong> Unlinking deletes the records you sent from the server and removes you from the pair. Storage: Google Cloud (US region).</p>
 <h2>Optional features</h2>
 <p>The app-block feature uses an accessibility service only to detect launches of apps you chose. You can turn it off in system settings. Screen sharing (Watch together) starts only when you approve the system prompt, streams your screen live to your linked partner (WebRTC, with Firebase used to set up the connection), and never records or stores it on a server. A notification is shown while sharing.</p>
 <p><strong>Website filtering by version.</strong> Version 2.1.6 removes website blocking and the Android VPN and DNS forwarding used by that feature. If website filtering was enabled in an earlier version, the local VPN processed standard DNS requests and sent allowed queries to Google Public DNS (dns.google) over HTTPS. Ordinary traffic bypassed the VPN, and the app did not store or share browsing history with a partner. You can stop filtering in earlier versions from the notification.</p>
 <h2>Payments and ads</h2>
-<p>Payments are processed by Google Play; the app never sees card details. Ads are non-personalized AdMob ads; the AD_ID permission is not used.</p>
+<p>Google Play processes payments; the app never receives card details. The app server processes the Firebase account identifier, Play product and purchase token, and verified purchase status to validate or restore purchases. When a subscriber enables partner sharing, the app server processes the linked account identifiers and entitlement status. The linked partner does not see the subscriber’s purchase history.</p>
+<p>Ads are non-personalized AdMob ads; the AD_ID permission is not used.</p>
 <h2>Deletion</h2>
-<p>Settings → Erase all data (device). Settings → Link partner → Unlink (server). For full server deletion email <a href="mailto:kayno@naver.com">kayno@naver.com</a>; handled within 7 days.</p>
+<p>Use Settings → Erase all data to remove local records or Settings → Link partner → Unlink to remove shared records. To delete your CoupleGuard account and server records, <a href="mailto:kayno@naver.com?subject=CoupleGuard%20account%20deletion">send a deletion request</a> with the Google account address you linked. Do not send a password or card number. You can request deletion after uninstalling the app. Requests are handled within seven days. Manage or cancel any subscription separately in <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a>.</p>
 <h2>Children</h2>
 <p>CoupleGuard is for adult couples and is not directed to anyone under 18.</p>
 </div>
