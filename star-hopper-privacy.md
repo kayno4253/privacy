@@ -5,48 +5,44 @@
 
 # 스타 호퍼 개인정보처리방침 / Star Hopper Privacy Policy
 
-최종 수정 2026-10-22 (현재 출시 후보에 적용) · 게시 위치: https://kayno4253.github.io/privacy/star-hopper-privacy.html
+2026년 12월 18일 개정 · 개발자 Herion
 
 ## 한국어
 
-**스타 호퍼(이하 "앱")는 개발자 자체 서버로 게임 진행 정보나 구매 영수증을 전송하지 않습니다. 진행 정보와 구매 확인용 영수증은 기기에 저장하며, 결제와 주문 정보는 Google Play가 처리합니다. 개발자는 환불·고객 지원을 위해 Google Play 주문 도구에서 주문 기록을 확인할 수 있습니다.**
+스타 호퍼는 별도의 사용자 계정 없이 플레이할 수 있습니다. 게임 진행 기록과 구매 확인 영수증을 개발자 서버로 보내지 않습니다.
 
-1. **기기 내 저장만 사용합니다.** 게임 진행 상황(임무·대원·유물·코인), 설정(음량·조작·언어)은 이 기기의 앱 전용 저장소에만 기록됩니다.
-   Android 백업을 켜 두었다면 Google이 제공하는 기기 백업에 포함될 수 있으며, 이는 사용자의 Android 설정을 따릅니다.
-2. **계정·광고·분석이 없습니다.** 로그인, 광고 SDK, 분석 SDK, 광고 ID 사용이 없습니다. `closed` 데모 flavor에는 결제 SDK와 인터넷 권한이 없습니다. `store` 결제 flavor는 Google Play Billing을 사용하며 비공개 테스트 트랙에도 배포될 수 있습니다. 트랙 이름만으로 결제 기능 유무가 결정되지는 않습니다.
-3. **선택 사항인 인앱 구매(`store` 결제 flavor).** 신규 판매 상품은 외형 3종이며 Google Play 결제로 처리됩니다. 기존 스타터 패키지·프리미엄 패스 구매 내역은 복원 대상으로 유지하며, 이번 버전에서는 해당 상품을 신규 판매하지 않습니다.
-   결제 정보(카드 등)는 Google이 자체 정책에 따라 처리하며 개발자에게 전달되지 않습니다. 앱은 구매 복원과 소유 확인을 위해
-   Google Play가 서명한 영수증(상품 ID, 구매 상태, 구매 토큰)을 기기 내부에만 보관하며 각 영수증 확인 시점부터 최대 14일간 오프라인 소유 확인에 사용합니다. 기존 구독의 오프라인 유효 확인은 마지막 성공 조회 후 최대 3일입니다.
-   기존 프리미엄 패스는 월 자동 갱신 구독이며 Google Play 계정의 구독 관리에서 언제든 해지할 수 있습니다. 구매 내역은 Google Play 주문 도구를 통해
-   개발자가 확인할 수 있으며 환불·고객 지원 목적 외에 사용하지 않습니다.
-4. **권한.** 진동(VIBRATE)은 피드백에만 쓰이며 설정에서 끌 수 있습니다. `store` flavor의 Google Play 결제 권한은 결제 라이브러리가 요구하는 것입니다.
-5. **아동.** 앱에는 개인정보를 입력하는 가입·프로필 기능이 없습니다. 구매 시 Google Play가 결제 및 주문 정보를 처리하며, 인앱 구매는 Google Play의 보호자 승인 설정을 따릅니다.
-6. **삭제.** 앱을 삭제하면 기기 내 데이터가 함께 삭제됩니다. Google Play 구매 기록은 Google 계정에 남습니다.
-7. **변경.** 방침이 바뀌면 이 페이지와 앱 설정 화면의 링크를 갱신합니다.
+1. **기기에 저장하는 정보**  
+   영웅, 장비, 코인, 이야기 진행, 음량, 진동, 언어, 알림 설정을 기기의 앱 전용 저장소에 보관합니다. 게임 이용 기록은 기기에서 집계합니다. Android 백업을 사용하면 게임 저장 파일은 백업과 기기 이전에 포함될 수 있습니다. Google Play 서명 영수증을 담은 별도 저장소는 게임 저장 백업에 포함하지 않습니다.
 
-기존 패키지의 코인·조각 지급 기록과 구독 일일 보상 기록은 기기 저장 및 Android 백업에 의존합니다. 서버 계정 동기화가 없어 백업 없이 데이터를 삭제하거나 다른 기기로 이동하면 지급 기록이 이어지지 않을 수 있습니다. 외형 소유권은 Google Play 구매 복원으로 확인합니다.
+2. **Google Play 결제**  
+   일부 외형과 추가 스킬 소켓을 선택적으로 일회성으로 구매할 수 있습니다. Google이 결제와 주문 정보를 처리합니다. 개발자는 Google Play 주문 도구로 환불과 구매 관련 지원에 필요한 주문 기록을 확인할 수 있습니다. 앱은 구매 확인과 복원을 위해 서명된 영수증이나 중복 지급을 방지하는 처리 기록을 기기에 보관합니다. 확인한 일회성 구매는 최대 14일, 기존 구독은 마지막 확인 후 최대 3일간 오프라인에서도 확인할 수 있습니다.
 
-문의: kayno@naver.com
+3. **광고·분석**  
+   4.10.2에는 광고 게재, 광고 ID의 사용, Firebase 분석 전송이 없습니다.
+
+4. **알림·결과 공유**  
+   출석 알림은 기기에서 예약합니다. 게임이나 Android 설정에서 끌 수 있습니다. 결과 공유를 누르면 결과 이미지가 사용자가 선택한 앱으로 전달됩니다.
+
+5. **삭제와 문의**  
+   앱을 삭제하면 기기에 저장된 진행과 설정이 삭제됩니다. Google Play 주문 기록은 Google 계정에 남습니다. 앱의 데이터 처리와 삭제에 관한 문의는 [kayno@naver.com](mailto:kayno@naver.com)으로 보내 주세요.
 
 ## English
 
-**Star Hopper (the "app") does not transmit game progress or purchase receipts to a developer-operated server. Progress and verification receipts are stored on the device. Google Play processes payments and order information, and the developer can access order records through Google Play order tools for refunds and support.**
+You can play Star Hopper without registering for a separate account. The game does not send game progress or purchase verification receipts to a developer-operated server.
 
-1. **On-device storage only.** Game progress (missions, crew, relics, coins) and settings (volume, controls, language) are written only to
-   the app's private storage on this device. If Android backup is enabled they may be included in Google's device backup under your own Android settings.
-2. **No accounts, ads or analytics.** There is no sign-in, no advertising SDK, no analytics SDK and no advertising ID. The `closed` demo flavor has neither the billing SDK nor the Internet permission. The `store` flavor uses Google Play Billing and may also be distributed on a closed-testing track. The track name does not determine whether billing is included.
-3. **Optional in-app purchases (store build).** New sales offer three cosmetic outfits through Google Play Billing. Existing Starter Pack and Premium Pass purchases remain restorable; this version does not offer new purchases of those legacy products.
-   Payment details are handled by Google under its own policies and never reach the developer. To restore purchases and confirm ownership the app
-   keeps only the Play-signed receipt (product id, purchase state, purchase token) in private device storage and uses each verified receipt for up to 14 days of offline
-   ownership checks from its own verification time. Legacy subscriptions have up to three days of offline access after their last successful query. The legacy Premium Pass is a monthly auto-renewing subscription that can be cancelled at any time in your Google Play subscriptions.
-   Order records are available to the developer through Google Play's order tools and are used only for refunds and support.
-4. **Permissions.** Vibration is used for feedback only and can be turned off in Settings. The Google Play billing permission in the store build is required by the billing library.
-5. **Children.** The app has no registration or profile forms requesting personal information. Google Play processes payment and order information when a purchase is made. In-app purchases follow Google Play's parental approval settings.
-6. **Deletion.** Uninstalling removes all on-device data. Google Play purchase records remain with your Google account.
-7. **Changes.** Updates are published on this page and linked from the in-game Settings screen.
+1. **On-device data**  
+   Heroes, gear, coins, story progress, volume, vibration, language and reminder settings are held in the app’s private storage. Gameplay counters stay on the device. When Android backup is enabled, the game save can be included in backups and device transfers. The separate storage that contains signed Google Play receipts is excluded from the game save backup.
 
-Legacy pack grants and daily subscription rewards are tracked in the device save and Android backup. Without an account sync server, clearing data or moving devices without backup may lose the grant history. Cosmetic ownership is checked through Google Play purchase restoration.
+2. **Google Play purchases**  
+   Selected outfits and an extra skill socket are available as optional one-time purchases. Google processes payments and order information. The developer can access order records in Play Console for refunds and purchase support. To verify and restore purchases, the app keeps signed receipts or processing records that prevent duplicate rewards on the device. Verified one-time purchases support offline ownership checks for up to 14 days. Existing subscriptions support checks for up to three days after the last successful check.
 
-Contact: kayno@naver.com
+3. **Advertising and analytics**  
+   Version 4.10.2 does not serve ads, use an advertising ID or send Firebase analytics data.
+
+4. **Reminders and sharing**  
+   Check-in reminders are scheduled on the device and can be turned off in the game or in Android settings. When you tap Share, the result image goes to the app you choose.
+
+5. **Deletion and contact**  
+   Uninstalling removes progress and settings from the device. Google Play purchase records stay in your Google account. For questions about data handling or deletion, contact [kayno@naver.com](mailto:kayno@naver.com).
 
 </main>
