@@ -5,7 +5,7 @@
 
 # 스타 호퍼 개인정보처리방침 / Star Hopper Privacy Policy
 
-2026년 12월 18일 개정 · 개발자 Herion
+2026년 12월 22일 개정 · 개발자 Herion
 
 ## 한국어
 
@@ -18,7 +18,7 @@
    일부 외형과 추가 스킬 소켓을 선택적으로 일회성으로 구매할 수 있습니다. Google이 결제와 주문 정보를 처리합니다. 개발자는 Google Play 주문 도구로 환불과 구매 관련 지원에 필요한 주문 기록을 확인할 수 있습니다. 앱은 구매 확인과 복원을 위해 서명된 영수증이나 중복 지급을 방지하는 처리 기록을 기기에 보관합니다. 확인한 일회성 구매는 최대 14일, 기존 구독은 마지막 확인 후 최대 3일간 오프라인에서도 확인할 수 있습니다.
 
 3. **광고·분석**  
-   4.10.2에는 광고 게재, 광고 ID의 사용, Firebase 분석 전송이 없습니다.
+   보상을 받으려고 사용자가 직접 고른 경우에만 Google AdMob 보상형 광고 영상이 재생됩니다. 자동으로 뜨는 광고와 배너는 없습니다. 광고 요청에는 아동 대상·동의 연령 미만 표시를 붙이고 전체이용가 등급 광고만 받으며, 맞춤 광고를 쓰지 않고 광고 ID 권한을 앱에서 제거했습니다. 광고를 불러오고 보여 주는 과정에서 Google이 기기 식별자, IP 주소로 추정한 대략적인 위치, 광고 상호작용, 진단 정보를 처리할 수 있습니다([Google 개인정보처리방침](https://policies.google.com/privacy)). Firebase 분석은 사용하지 않습니다.
 
 4. **알림·결과 공유**  
    출석 알림은 기기에서 예약합니다. 게임이나 Android 설정에서 끌 수 있습니다. 결과 공유를 누르면 결과 이미지가 사용자가 선택한 앱으로 전달됩니다.
@@ -37,7 +37,7 @@ You can play Star Hopper without registering for a separate account. The game do
    Selected outfits and an extra skill socket are available as optional one-time purchases. Google processes payments and order information. The developer can access order records in Play Console for refunds and purchase support. To verify and restore purchases, the app keeps signed receipts or processing records that prevent duplicate rewards on the device. Verified one-time purchases support offline ownership checks for up to 14 days. Existing subscriptions support checks for up to three days after the last successful check.
 
 3. **Advertising and analytics**  
-   Version 4.10.2 does not serve ads, use an advertising ID or send Firebase analytics data.
+   A Google AdMob rewarded video plays only when you choose to watch one for a reward. There are no banners and no ads that appear on their own. Ad requests are tagged as child-directed and under the age of consent, are limited to ads rated for everyone, are not personalised, and the advertising ID permission is removed from the app. To load and show ads, Google may process device identifiers, approximate location derived from the IP address, ad interactions and diagnostics ([Google Privacy Policy](https://policies.google.com/privacy)). The app does not use Firebase analytics.
 
 4. **Reminders and sharing**  
    Check-in reminders are scheduled on the device and can be turned off in the game or in Android settings. When you tap Share, the result image goes to the app you choose.
